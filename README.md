@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# The Lost & Found Detective
 
-## Getting Started
+An AI-powered Lost & Found platform that matches lost and found items using images, descriptions, timestamps, and locations, verifies ownership through targeted challenge questions, and facilitates safe item recovery through an agentic workflow.
 
-First, run the development server:
+## Tech Stack
+
+- **Framework:** Next.js (App Router) + TypeScript
+- **Styling:** Tailwind CSS (Dark Navy & Electric Blue theme)
+- **Database, Auth & Storage:** Supabase (wired in upcoming phases)
+- **AI Engine:** Gemini API (server-side multimodal analysis & matching in upcoming phases)
+- **Deployment:** Vercel
+
+## Current Status — Phase 1
+
+- Complete Next.js App Router project structure across all 10 planned pages
+- Reusable UI primitives (`Button`, `Badge`, `Card`, `SectionHeading`) and shared layout (`Navbar`, `Footer`, `PhasePlaceholder`)
+- Full Landing Page (`/`) with interactive Agentic Workflow walkthrough
+- Health endpoint (`/api/health`) and `.env.example` prepared for Vercel & Supabase
+
+> Note: Authentication, database persistence, and Gemini AI matching are **not** simulated on the frontend; route stubs cleanly indicate their upcoming implementation phase.
+
+## Local Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Copy `.env.example` to `.env.local` when configuring Supabase and Gemini keys in later phases.
